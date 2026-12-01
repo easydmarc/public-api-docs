@@ -4,4 +4,6 @@ include:
     inputs:
       # A normal stage: this pipeline has no other merge request job, and GitLab creates no pipeline whose only jobs sit in .post.
       stage: test
+  # security-ci:sast runs Semgrep (report-only by default; see easydmarc/security-ci).
+  - component: $CI_SERVER_FQDN/easydmarc/security-ci/sast@0.1.0
 
